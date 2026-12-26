@@ -9,13 +9,18 @@
   <img src="https://github-readme-stats.vercel.app/api?username=PMRAZOR&show_icons=true&bg_color=30,e96443,904e95&title_color=fff&text_color=fff&icon_color=fff" width="405" alt="PM.RAZOR's GitHub stats" />
 </div> -->
 <h3 align="center">Services</h3>
+<h5 align="center">Baton, The desktop IDE for conducting a team of AI coding agents</h5>
+<div align="center">
+  <a href="https://github.com/Baton-IDE/Baton">
+    <img src="https://github.com/Baton-IDE/Baton/blob/main/src/assets/logo.png" height="100" width="100" />&nbsp
+  </a>
+</div>
 <h5 align="center">TEKKEN 8 Online Stats & Live Matching Analyzer</h5>
 <div align="center">
   <a href="https://tlounge.live">
     <img src="https://tlounge.live/TLL_logo.png" height="100" width="100" />&nbsp
   </a>
 </div>
-
 <!-- <div align="center">
   <img src="http://mazandi.herokuapp.com/api?handle=hslee1659&theme=warm"/>
   &nbsp;&nbsp;&nbsp;
